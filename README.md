@@ -4,7 +4,7 @@
 
 1. **Clone the activity repository:**
   ```bash
-  git clone "https://github.com/HenryBcit/mdia1620-class8-activity-pt1.git"
+  git clone "https://github.com/HenryBcit/mdia1620-class8-activity.git"
   ```
 2. **Run the prepare file:**
   ```bash
