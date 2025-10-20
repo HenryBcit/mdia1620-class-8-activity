@@ -4,7 +4,7 @@
 
 1. **Clone the activity repository:**
   ```bash
-  git clone "https://github.com/HenryBcit/mdia1620-class6-activity-pt1.git"
+  git clone "https://github.com/HenryBcit/mdia1620-class8-activity-pt1.git"
   ```
 2. **Run the prepare file:**
   ```bash
@@ -51,5 +51,4 @@
     - if the amount of tries is bigger than 2, then log `you are close to losing!`
     - if the amount of tries is bigger or equal to 5, then log `oh no!! almost gameover!`
   - Uncomment the StoreQuestion() and StoreAnswer() function, and try to make the game store a custom question and answer
-    - if the input is empty log `make sure you write a question and answer for the game before it starts`# mdia1620-class-8-activity
-# mdia1620-class-8-activity
+    - if the input is empty log `make sure you write a question and answer for the game before it starts`
